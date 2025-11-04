@@ -1,114 +1,99 @@
-# 💙 CICATRIZA VIDA — Entrega 4: Versionamento, Acessibilidade e Deploy
+# 💙 Cicatriza Vida — Plataforma de Apoio à Saúde Comunitária
 
-## 🧭 Sobre o Projeto
-**Cicatriza Vida** é uma plataforma web desenvolvida para apoiar pessoas com feridas crônicas, especialmente casos de **pé diabético** e **lesões por pressão**.  
-O sistema foi construído como parte da disciplina **Desenvolvimento Front-End Para Web**, visando integrar práticas de desenvolvimento front-end, interatividade, acessibilidade e publicação profissional.
-
----
-
-## 🎯 Objetivo da Entrega IV
-Consolidar o projeto com a aplicação de:
-- **Versionamento profissional com Git/GitHub (GitFlow)**;  
-- **Acessibilidade conforme WCAG 2.1 nível AA**;  
-- **Otimização de arquivos para produção**;  
-- **Deploy público do sistema.**
+**Versão:** 4.0  
+**Entrega 4 – Versionamento, Acessibilidade e Deploy**
 
 ---
 
-## 🧱 1. Controle de Versão (Git/GitHub)
+## 📘 Descrição do Projeto
+O **Cicatriza Vida** é uma aplicação web desenvolvida para promover o acesso à informação, assistência e doações voltadas a pacientes com feridas crônicas, como o pé diabético e lesões por pressão.  
+Nesta quarta entrega, o foco foi consolidar todas as funcionalidades já desenvolvidas, aplicando **boas práticas de versionamento, acessibilidade e deploy**, tornando o sistema mais profissional e alinhado às diretrizes **WCAG 2.1 Nível AA**.
 
-Foi implementada a estratégia **GitFlow**, com organização de branches e versionamento semântico.
+---
 
-### 🔧 Estrutura Utilizada:
-- `main` → versão estável em produção.  
-- `develop` → ambiente de desenvolvimento e ajustes.  
-- Tags de release criadas conforme padrão **SemVer (ex: v1.0.0)**.
+## 🎯 Objetivos da Entrega IV
 
-### 📜 Histórico de Commits:
-Os commits foram realizados com mensagens semânticas, claras e organizadas:
-- `♿ feat:` para novas funcionalidades relacionadas à acessibilidade;  
-- `🎨 style:` para ajustes visuais e de contraste;  
-- `🔧 fix:` para correções pontuais;  
-- `🧩 refactor:` para melhorias no código.
+A Entrega IV teve como meta aplicar padrões técnicos que transformassem o projeto em uma aplicação acessível, otimizada e pronta para publicação. Foram implementadas as seguintes etapas:
 
-### 🧾 Exemplo prático de fluxo:
-```bash
-git checkout -b develop
-git add .
-git commit -m "♿ feat: ajustes de acessibilidade conforme WCAG 2.1"
-git checkout main
-git merge develop
-git tag -a v1.0.0 -m "🚀 Versão final - Entrega IV"
-git push origin main --tags
+- ✅ **Controle de Versão com Git/GitHub** utilizando a estratégia GitFlow;  
+- ✅ Histórico de commits semânticos e organizados;  
+- ✅ Sistema de **releases com versionamento semântico**;  
+- ✅ Implementação de **acessibilidade e usabilidade aprimoradas**;  
+- ✅ **Otimização de performance** para ambiente de produção;  
+- ✅ Preparação completa para **deploy público**.
 
-Além disso:
-Foi criado Pull Request da branch develop para main;
-Configurados Issues e Milestones para controle de etapas.
+---
 
-♿ 2. Acessibilidade (WCAG 2.1 – Nível AA)
-Foram aplicadas práticas de acessibilidade para tornar a plataforma inclusiva e compatível com leitores de tela e navegação por teclado.
+## 🧩 Principais Implementações Técnicas
 
-✅ Ações Implementadas:
-Critério	Aplicação
-Navegação por teclado	Todos os links, botões e formulários recebem foco e podem ser navegados via TAB.
-Estrutura semântica	Uso correto de <header>, <nav>, <main>, <section>, <footer>.
-Contraste mínimo (4.5:1)	Verificado e ajustado o contraste entre textos e fundos.
-Leitores de tela (ARIA)	Inclusão de aria-label e alt em ícones, botões e imagens.
-Modo escuro acessível	Implementado modo noturno com contraste adequado e legibilidade.
+### 🔁 **Versionamento e Organização**
+- Aplicação do **GitFlow**, com branches dedicadas a `feature`, `develop` e `main`.  
+- Histórico de commits padronizado com mensagens semânticas (ex: ✨ feature, 🐛 fix, 🎨 style, 🚀 deploy).  
+- Criação da **release `v1.0.0`** com changelog documentado.  
+- Uso de **issues e milestones** para controle de progresso.  
 
-Ferramentas de validação utilizadas:
-WAVE Web Accessibility Tool
-Accessibility Insights for Web (Microsoft)
+### ♿ **Acessibilidade (WCAG 2.1 Nível AA)**
+- Inclusão de **navegação por teclado** em todos os botões e formulários.  
+- Estrutura HTML revisada com **tags semânticas** (`header`, `main`, `section`, `article`, `footer`).  
+- **Contraste aprimorado** de acordo com o padrão 4.5:1.  
+- Implementação de **modo escuro e alto contraste acessível**:
+  - Cabeçalho amarelo-claro com textos azul-escuro;
+  - Títulos em amarelo-escuro;
+  - Textos e parágrafos em branco;
+  - Botões azuis com textos brancos;
+  - Cards e seções ajustados para leitura confortável.  
+- Suporte completo a **leitores de tela** e rótulos `aria-label`.
 
-⚙️ 3. Otimização para Produção
-O projeto foi otimizado para melhor desempenho e carregamento rápido, conforme orientações da atividade.
+### ⚙️ **Otimização para Produção**
+- Minificação e compactação de arquivos:
+  - `styles.min.css`, `theme.css`, `main.js` e `chat.js` otimizados;
+- Compressão e reestruturação de imagens (`.png`, `.jpg`);
+- Organização modular dos scripts e folhas de estilo;
+- Scripts revisados para garantir carregamento assíncrono e leveza.  
 
-🔍 Medidas aplicadas:
-Etapa	Ação
-Minificação de CSS	Arquivo styles.min.css gerado com CSSMinifier.
-Minificação de JavaScript	Arquivo script.min.js criado com JSCompress.
-Minificação de HTML	Código reduzido com HTML Minifier.
-Compressão de imagens	Todas as imagens otimizadas via TinyPNG.
-Verificação de desempenho	Teste via Lighthouse (Google Chrome DevTools).
+### 💬 **Funcionalidades Interativas**
+- Sistema de **chat flutuante inteligente**, com:
+  - Saudações automáticas (bom dia, boa tarde, boa noite, oi, olá);
+  - Respostas interativas conforme o tema solicitado (doações, inscrição, contato, voluntariado);
+  - Reinício automático das conversas a cada nova página;
+  - Efeitos visuais de digitação “...” para tornar o diálogo mais natural.
+- Dashboard com **gráficos interativos** e métricas atualizadas.
+- Botões e cards ajustados para **feedback visual** e foco acessível.
 
-⏱️ Tempo médio de carregamento: inferior a 5 segundos.
+---
 
-🌐 4. Deploy (Publicação)
-O projeto foi publicado em ambiente de produção utilizando GitHub Pages.
-🔗 Link público do sistema:
-👉 Acesse Cicatriza Vida Online
+## 📂 Estrutura do Projeto
 
-📦 5. Repositório Entregue
-O repositório GitHub contém:
-Código-fonte completo e atualizado;
-Histórico de commits organizado;
-Tag de release (v1.0.0);
-Pull Request documentado (develop → main);
-Issues e milestones configurados;
-README profissional completo.
+CicatrizaVida4/
+├── css/
+│ ├── base.css
+│ ├── components.css
+│ ├── styles.min.css
+│ ├── theme.css
+│ └── variables.css
+├── js/
+│ ├── main.js
+│ ├── chat.js
+│ ├── dados.js
+│ ├── dashboard.js
+│ ├── favoritos.js
+│ └── utils.js
+├── images/
+├── index.html
+├── cadastro.html
+├── inscricao.html
+├── painel.html
+├── projetos.html
+├── voluntario.html
+├── styleguide.html
+└── README.md
 
-🧩 6. Documentação Técnica
+---
 
-A documentação foi revisada e atualizada, contendo:
-Descrição do projeto;
-Objetivos e entregas;
-Estrutura de diretórios;
-Versão atual;
-Créditos de desenvolvimento.
+## 🌐 Deploy e Testes
 
-📘 Resumo das Etapas Concluídas
-Etapa	Status
-Estrutura HTML semântica	✅
-CSS responsivo e otimizado	✅
-Funcionalidades JS (chat e dashboard)	✅
-Acessibilidade (WCAG 2.1 AA)	✅
-Versionamento GitFlow	✅
-Deploy (GitHub Pages)	✅
-Documentação final	✅
+O projeto está pronto para publicação e foi testado em ambiente local utilizando **Live Server** e **GitHub Pages**.  
+Todos os recursos estão responsivos e funcionais em **dispositivos móveis, tablets e desktops**.
 
 👩‍💻 Autoria
-Desenvolvido por: Nandria da Silva Brizido
-Curso: Ciência da Computação – 1º Semestre
-Instituição: Cruzeiro do Sul Virtual
-Disciplina: Desenvolvimento Front-End Para Web
-Entrega 4 — 2025
+Desenvolvido por: Nandria da Silva Brizido - Academica de Ciencia da Computação
